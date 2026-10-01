@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Nova Scotia mesh</title>
+    <meta name="viewport" content="width=device-width, inital-scale=1.0">
+        <!-- Compiled and minified CSS -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.2.2/dist/css/materialize.min.css">
+        <!-- Compiled and minified JavaScript -->
+        <script src="https://cdn.jsdelivr.net/npm/@materializecss/materialize@2.2.2/dist/js/materialize.min.js"></script>
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+
+   </head>
+   <body>
+       <nav class="nav navbar blue darken-4">
+         <div class="nav-wrapper container">
+           <a href="#!" class="brand-logo white-text"><i class="material-icons">NSMESH</i></a>
+           <!--Mobile -->
+           <a href="#!" data-target="mobile-blog" class="sidenav-trigger"><i class="material-icons white-text">menu</i></a>
+
+           <!--Desktop-->
+           <ul class="right hide-on-med-and-down valign-wrapper">
+             <li><a class="white-text waves-effect" href="../">Home page</a></li>
+             <li><a class="white-text waves-effect" href="#">Blog</a></li>
+             <li><a class="white-text waves-effect" href="https://meshtastic.org/docs/hardware/devices/" target="_blank">Meshtastic Docs</a></li>
+           </ul>
+         </div>
+       </nav>
+       <!--MOBILE SYSTEM!-->
+       <ul class="sidenav" id="mobile-blog">
+           <div class="section">
+             <li><a class="btn outlined waves-effect" href="index.html">Home page</a></li>
+             <li><a class="btn outlined waves-effect" href="#!">Blog (this page)</a></li>
+             <li><a class="btn outlined waves-effect" href="https://meshtastic.org/docs/hardware/devices/" target="_blank">Meshtastic Docs</a></li>
+           </div>
+       </ul>
+       <div class="container">
+           <h3 class="title center">Nothing here, yet check back soon!</h3>
+
+           <div class="row">
+               <div class="col 4 s12 m4 l4 card-panel">
+                   <h3>Build 1</h3>
+                   <p>This is where a cool build will go</p>
+               </div>
+
+           <div class="col 4  s12 m4 l4 card-panel">
+                    <h3>Build 2</h3>
+                     <p>This is where a cool build will go</p>
+            </div>
+            <div class="col 4 s12 m4 l4 card-panel">
+                     <h3>Build 3</h3>
+                      <p>This is where a cool build will go</p>
+             </div>
+
+            </div>
+
+       </div>
+       <footer class="page-footer">
+         <div class="container">
+           <div class="row">
+             <div class="l6 s12">
+               <p>All designs are proudly made and designed in Canada 🇨🇦</p>
+             </div>
+           </div>
+         </div>
+       </footer>
+   </body>
+   <script type="text/javascript" src="css/materialize-v2.2.2/js/materialize.js"></script>
+   <script>
+         document.addEventListener('DOMContentLoaded', function() {
+           var elems = document.querySelectorAll('.sidenav');
+           var instances = M.Sidenav.init(elems);
+         });
+       </script>
+</html>
